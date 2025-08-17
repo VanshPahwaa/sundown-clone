@@ -1,0 +1,614 @@
+@font-face {
+    font-family: sundown;
+    src: url(../NeueHaasDisplayMediu.ttf);
+}
+
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sundown
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+
+#main {
+    position: relative;
+    z-index: 10;
+     overflow: visible;  
+}
+
+#page1 {
+    background-color: #EFEAE3;
+    width: 100%;
+    min-height: 100vh;
+    padding: 2vw 2vw;
+    position: relative;
+
+}
+
+#nav-parent {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2vw 0vw;
+    width: 100%;
+    /* position: relative; */
+    /* z-index: 30; */
+}
+
+#nav-part2 {
+    display: flex;
+    align-items: center;
+    gap: 1vw;
+}
+
+
+
+#nav-part2 h4 a {
+    color:#000;
+    text-decoration: none;
+    z-index: 1;
+    position: relative;
+}
+
+#nav-part2 h4 {
+    border: #0000003c 1px solid;
+    border-radius: 50px;
+    padding: 10px 20px;
+    font-weight: 500;
+    color: #000000bb;
+    transition: all ease 0.4s;
+    font-size: 18px;
+    position: relative;
+    overflow: hidden;
+}
+
+
+
+
+#nav-part2 h4::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    position: absolute;
+    left: 0;
+    bottom: -100%;
+    border-radius: 50%;
+    transition: all 0.4s ease;
+}
+
+#nav-part2 h4:hover::after {
+    bottom: 0%;
+    border-radius: 0;
+}
+
+#nav-part2 h4:hover a {
+    color: #fff;
+}
+
+#menu {
+    display: none;
+}
+#menu h4 {
+    border: #0000003c 1px solid;
+    border-radius: 50px;
+    padding: 10px 20px;
+    color: #000000bb;
+    transition: all ease-in-out 0.4s;
+    font-size: 18px;
+    position: relative;
+    
+}
+#page1 #center {
+    height: 65vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    border-bottom: 1px solid #0000003c;
+    padding-bottom: 8vw;
+    width: 100%;
+}
+
+#left h3 {
+    width: 25vw;
+    font-size: 1.8vw;
+    line-height: 2vw;
+}
+
+#center #right h2 {
+    font-size: 10vw;
+    text-align: right;
+    line-height: 8vw;
+}
+
+
+#page1 video {
+    width: 100%;
+    border-radius: 30px;
+    /* z-index: 2; */
+    margin-top: 4vw;
+    position: relative;
+}
+
+#hero1 {
+    width: 46vw;
+    height: 36vw;
+    right: 0;
+    top: 75vh;
+    /* z-index: 1; */
+    position: absolute;
+
+    /* border-top-left-radius: 40%;
+    border-bottom-left-radius: 40%;
+    position: absolute;
+    background-color: orangered; */
+    /* z-index: 1; */
+}
+
+#hero1-part1 {
+    background-color: #FE320A;
+    height: 100%;
+    width: 100%;
+    border-top-left-radius: 50%;
+    border-bottom-left-radius: 50%;
+    border-top-right-radius: 5%;
+    filter: blur(10px);
+    position: absolute;
+}
+
+#hero1-part2 {
+    background: linear-gradient(#FE320A, #fe3f0a);
+    /* background-color: white; */
+    height: 40vw;
+    width: 50vw;
+    border-radius: 50%;
+    position: absolute;
+    /* z-index: 20; */
+    animation-name: anime2;
+    animation-duration: 7s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    filter: blur(25px);
+}
+
+#hero1-part3 {
+    background: linear-gradient(#FE320A, #fe3f0a);
+    /* background-color: white; */
+    height: 40vw;
+    width: 50vw;
+    position: absolute;
+    /* z-index: 10; */
+    border-radius: 50%;
+    filter: blur(25px);
+    animation-name: anime3;
+    animation-duration: 7s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+@keyframes anime3 {
+    from {
+        transform: translate(50%, -10%);
+    }
+
+    to {
+        transform: translate(10%,10%);
+    }
+}
+
+@keyframes anime2 {
+    from {
+        transform: translate(5%, -10%);
+    }
+
+    to {
+        transform: translate(-10%, 10%);
+    }
+}
+
+#page2 {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #EFEAE3;
+    padding: 8vw 0vw;
+    position: relative;
+}
+
+#moving-text {
+    overflow-x: auto;
+    white-space: nowrap;
+    /* position: absolute; */
+}
+
+
+#moving-text::-webkit-scrollbar {
+    display: none;
+}
+
+.con {
+    display: inline-block;
+    animation-name: movingtext;
+    animation-duration: 10s;
+    /* white-space:nowrap; */
+    /* animation-direction: alternate; */
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes movingtext {
+    from {
+        transform: translateX(0%);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+
+.con h2 {
+    font-size: 9vw;
+    display: inline-block;
+    /* margin: 0 2vw; */
+
+}
+
+#gola {
+    background-color: #FE320A;
+    width: 5vw;
+    height: 5vw;
+    /* width:70px;
+    height:70px; */
+    border-radius: 50%;
+    display: inline-block;
+    margin: 1vw 2vw;
+
+}
+
+
+
+#page2-bottom {
+    width: 100%;
+    min-height: 80vh;
+    padding: 4.5vw;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    /* position: relative; */
+    /* z-index: 9; */
+
+}
+
+#page2-bottom h1 {
+    font-size: 4vw;
+    /* width:55vw; */
+    width: 60%;
+    line-height: 4vw;
+    position: relative;
+    z-index: 10;
+}
+
+#page2-bottom-part2 {
+    width: 23%;
+}
+
+#page2-bottom-part2 img {
+    height:13vw;
+    width: 100%;
+    border-radius: 15px;
+
+}
+
+#page2-bottom-part2 p {
+    font-weight: 200;
+    margin-top: 2vw;
+    font-size: 15px;
+}
+
+
+#hero2 {
+    width: 30vw;
+    height: 30vw;
+    border-radius: 50%;
+    position: absolute;
+    background: linear-gradient(to top right, #fe3f0a, #ff3700);
+    filter: blur(15px);
+    left: 20%;
+    top: 40%;
+    animation-name: hero2move;
+    animation-iteration-count: infinite;
+    animation-duration: 10s;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+
+}
+
+@keyframes hero2move {
+    from {
+        transform: translate(10%, -10%) skew(12deg);
+    }
+
+    to {
+        transform: translate(-10%, 10%) skew(-12deg);
+    }
+}
+
+
+#page3 {
+    width: 100%;
+    min-height: 70vh;
+    background-color: #EFEAE3;
+    /* position: relative; */
+}
+
+
+
+.elem {
+    border-bottom: 1px solid #472b2b1f;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+.elem img {
+    display: none;
+}
+
+.elem h2 {
+    font-size: 3.2vw;
+    position: relative;
+   padding: 2.3vw;
+}
+
+.elem .overlay {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    bottom: 100%;
+    transition: 0.3s ease;
+    background-color: #ED972C;
+}
+
+
+#scr {
+    height: 30vw;
+    width: 25vw;
+    border-radius: 15px;
+    background-color: #ED972C;
+    position: fixed;
+    z-index: 9999;
+    top: 25%;
+    left: 50%;
+    display: none;
+    background-size: contain;
+    background-position: center;
+}
+
+
+
+.elem:hover .overlay {
+    bottom: 0%;
+
+}
+
+
+
+#page4 {
+    width: 100%;
+    height: auto;
+    background-color: #EFEAE3;
+    padding: 4vw 0;
+}
+
+#page4-top {
+    width: auto;
+    height: 110vh;
+    background-color: black;
+    border-radius: 30px;
+    margin: 10vw 4vw;
+}
+
+#page4 #page4-bottom {
+    width: 100%;
+    height: 50vh;
+    margin: 5vw 0;
+}
+
+
+.swiper {
+    width: 100%;
+    height: 90%;
+}
+
+.swiper-wrapper{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+
+.swiper-slide {
+    width: 26vw;
+    height: 80%;
+    font-size: 15px;
+    display: flex;
+    padding: 0vw 2vw;
+    justify-content: space-between;
+    align-items: start;
+    border-left: 1px solid #332a2a49;
+    flex-direction: column;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 55%;
+    height: 40%;
+    object-fit: contain;
+}
+
+.swiper-slide p{
+    width: 75%;
+}
+
+#page5 {
+    height: 100vh;
+    width: 100%;
+    opacity: 0;
+    background-color: white;
+    position: relative;
+    z-index: 20;
+}
+
+#footer {
+    height: 110vh;
+    width: 100%;
+    background-color: #000;
+    position: fixed;
+    bottom: 0;
+    /* z-index: 9; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+
+}
+
+#footer #footer-head {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    margin: 10vw;
+    margin-bottom: 0vw;
+}
+#footer-head #email {
+    width: 250px;
+}
+
+
+#footer-head #email p {
+    width: 100%;
+}
+
+#footer-head div>h3 {
+    color: white;
+    font-size: 25px;
+}
+
+
+#footer-bottom {
+    display: flex;
+    flex-direction: column;
+
+}
+
+#footer-bottom h1 {
+    font-size: 23vw;
+    color: white;
+    text-align: center;
+    overflow: auto;
+
+}
+
+#footer-bottom #footer-navs {
+    /* height: 40%; */
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #ffffff33;
+    width: 95%;
+    margin: auto;
+    padding: 2vw 0vw;
+}
+
+#footer-navs h3 {
+    padding: 0vw;
+    font-size: 15px;
+    color: white;
+}
+
+
+#loader {
+    background-color: #000;
+    position: fixed;
+    height: 100vh;
+    width: 100%;
+    z-index: 50;
+    top: 0;
+    /* text-align: center; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: loaderswipe;
+    animation-direction:normal;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-in-out;
+    animation-duration: 2s;
+    animation-delay:5s;
+    animation-fill-mode: forwards;
+}
+
+#wrapper-loaderheadings{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+
+
+#loader #wrapper-loaderheadings h2{
+    color: transparent;
+    font-size: 4vw;
+    background: linear-gradient(to right, orange, orangered);
+    -webkit-background-clip: text;
+    position: absolute;
+    /* top: 40%;
+    left: 37%; */
+    animation-name: load;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+    animation-delay: 1s;
+    animation-timing-function: linear;
+    opacity: 0;
+}
+
+#loader #wrapper-loaderheadings h2:nth-child(2){
+    animation-delay: 2s;
+}
+
+#loader #wrapper-loaderheadings h2:nth-child(3){
+    animation-delay: 3s;
+}
+
+@keyframes load {
+    0% {
+        opacity: 0;
+    }
+    10%{
+        opacity: 1;
+    }
+    90%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 0;
+    }
+}
+
+
+@keyframes loaderswipe {
+    from {
+        top: 0;
+    }
+
+    to {
+        top: -100%;
+    }
+}
